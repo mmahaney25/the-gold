@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import Link from 'next/link';
 
 export default function Home() {
   const [files, setFiles] = useState<File[]>([]);
@@ -48,6 +49,14 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-100 to-slate-200 p-8">
       <main className="max-w-2xl mx-auto">
+        <nav className="flex justify-end mb-4">
+          <Link
+            href="/about"
+            className="text-blue-600 hover:text-blue-700 font-medium transition"
+          >
+            About Us →
+          </Link>
+        </nav>
         <h1 className="text-4xl font-bold text-slate-900 mb-2">Heirloom Valuator</h1>
         <p className="text-slate-600 mb-8">Upload up to 3 photos. We'll value your item using multiple sources.</p>
 
